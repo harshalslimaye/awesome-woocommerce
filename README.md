@@ -66,6 +66,7 @@ A curated list of free and open source [WooCommerce](https://wordpress.org/plugi
 - [CoinPayments.net Payment Gateway for WooCommerce](https://wordpress.org/plugins/coinpayments-payment-gateway-for-woocommerce/)
 - [Pay with Amazon](https://woocommerce.com/products/pay-with-amazon/) - Pay with Amazon is embedded in your WooCommerce store
 - [WooCommerce CCAvenue gateway](https://wordpress.org/plugins/ccavenue-payment-gateway-woocommerce/) - Allows you to use CCAvenue payment gateway with the WooCommerce plugin
+- [Caravel Pay for WooCommerce](https://wordpress.org/plugins/caravel-pay/) - Hosted card, Apple Pay, Google Pay, PayPal, and Venmo checkout with direct Polygon USDC payouts to your own wallet (2% Caravel fee on top of card provider fees)
 
 ### Products
 - [WooCommerce Product Fees](https://wordpress.org/plugins/woocommerce-product-fees/) - Allows you to add additional fees at checkout based on products in the cart
